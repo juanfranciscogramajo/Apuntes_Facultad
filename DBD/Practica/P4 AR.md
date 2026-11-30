@@ -196,3 +196,7 @@ a)
 a,d
 10.4) a,d
 10.5) b,c
+PARCIAL 
+![[Pasted image 20261130204007.png]]
+tripleFelina <= πid_mascota(σnombrev = 'Triple Felina' ^ precio < 10000(Aplicacio))
+πidMascota (Mascota |X| tripleFelina)
