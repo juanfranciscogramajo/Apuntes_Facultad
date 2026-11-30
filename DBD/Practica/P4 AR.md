@@ -198,5 +198,18 @@ a,d
 10.5) b,c
 PARCIAL 
 ![[Pasted image 20261130204007.png]]
-tripleFelina <= πid_mascota(σnombrev = 'Triple Felina' ^ precio < 10000(Aplicacio))
+
+tripleFelina <= πid_mascota(σnombrev = 'Triple Felina' ^ precio < 10000(Aplicacion_Vacuna))
 πidMascota (Mascota |X| tripleFelina)
+
+consultas2026 <= πid_mascota(σfecha >= '2026-01-01' ^ fecha < '2027-01-01'(Consulta))
+πid_mascota, nombre, especie, raza, f_nac, dni_cliente(Mascota |X| (πid_mascota(Mascota) - consultas2026))
+
+SELECT m.nombre, m.especie, m.raza, m.f_nac, m.dni_cliente
+FROM Mascota m
+INNER JOIN Aplicacion_Vacuna a ON a.id_mascota = m.id_mascota
+WHERE a.nombreV = 'Triple Felina' AND a.precio < 10000
+
+SELECT m.nombre, m.especie, m.raza, m.f_nac, m.dni_cliente
+FROM Mascota m
+WHERE 
