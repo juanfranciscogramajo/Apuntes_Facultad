@@ -217,3 +217,11 @@ WHERE m.id_mascota NOT IN (
     FROM Consulta c 
     WHERE c.fecha >= '2026-01-01' AND c.fecha < '2027-01-01'
 )
+
+SELECT c.nombre, c.apellido, c.telefono, COUNT()  as cantidad_mascotas
+FROM Cliente c
+INNER JOIN Mascota m ON m.dni_cliente = c.dni
+GROUP BY c.dni, c.nombre, c.apellido, c.telefono
+HAVING COUNT() > 2
+ORDER BY cantidad_mascotas DESC; 
+
