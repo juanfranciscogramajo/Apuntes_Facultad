@@ -227,4 +227,12 @@ ORDER BY cantidad_mascotas DESC;
 
 SELECT m.nombre, m.especie, m.raza, m.f_nax, m.dni_cliente
 FROM Mascota m
-INNER JOIN Consulta c ON c.id
+INNER JOIN Consulta c ON c.id_mascota = m.id_mascota
+WHERE c.diagnostico = '%rabia%'
+AND NOT EXISTS(
+	SELECT *
+	FROM Aplicacion_Vacuna a
+	WHERE m.id_mascota = a.id_mascota AND nombreV = 'Antirrabica'
+)
+
+INSERT TO Mascota (id_mascota, nombre, especie, raza, f_nac, dni_cliente) VALUES (213123, Andy, perro, maltes, 2025-05-05, 47020512)
