@@ -212,4 +212,8 @@ WHERE a.nombreV = 'Triple Felina' AND a.precio < 10000
 
 SELECT m.nombre, m.especie, m.raza, m.f_nac, m.dni_cliente
 FROM Mascota m
-WHERE 
+WHERE m.id_mascota NOT IN (
+    SELECT c.id_mascota
+    FROM Consulta c 
+    WHERE c.fecha >= '2026-01-01' AND c.fecha < '2027-01-01'
+)
