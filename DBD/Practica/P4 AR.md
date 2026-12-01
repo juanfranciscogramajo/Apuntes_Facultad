@@ -225,3 +225,6 @@ GROUP BY c.dni, c.nombre, c.apellido, c.telefono
 HAVING COUNT() > 2
 ORDER BY cantidad_mascotas DESC; 
 
+SELECT m.nombre, m.especie, m.raza, m.f_nax, m.dni_cliente
+FROM Mascota m
+INNER JOIN Consulta c ON c.id
