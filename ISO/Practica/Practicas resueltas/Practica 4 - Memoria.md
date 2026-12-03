@@ -191,3 +191,9 @@ iv. 45687
 C = 45687 DIV (16x63) = 45
 H =(45687 MOD (16x63)) / 63 = 5 
 S = (45687 MOD (16x63)) mod 63 + 1 = 13
+## 26)
+a-i)  sector = 512 bytes, referenciare = 32 bits, 32/8 = 4 bytes, 512/4 = 128
+a-ii) 
+directos + indirectos simples + indirectos dobles = cantidad de sectores 
+10 + 128 + 2*(128^2) = 32906 sectores
+cantidad tamanio todos los sectores = 32906x512 = 168
