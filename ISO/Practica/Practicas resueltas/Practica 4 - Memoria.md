@@ -196,4 +196,8 @@ a-i)  sector = 512 bytes, referenciare = 32 bits, 32/8 = 4 bytes, 512/4 = 128
 a-ii) 
 directos + indirectos simples + indirectos dobles = cantidad de sectores 
 10 + 128 + 2*(128^2) = 32906 sectores
-cantidad tamanio todos los sectores = 32906x512 = 168
+cantidad tamanio todos los sectores = 32906x512 = 16847872 BYTES si quiero Mib /1024/1024
+a-iii) 
+55 KiB * 1024 = 56320 / 512 = 110 sectores
+12 KiB * 1024 = 12288 / 512 = 24 sectores
+1075 KiB * 1024 = 1100800 / 512 = 2150 sectores 
