@@ -199,5 +199,15 @@ directos + indirectos simples + indirectos dobles = cantidad de sectores
 cantidad tamanio todos los sectores = 32906x512 = 16847872 BYTES si quiero Mib /1024/1024
 a-iii) 
 A = 55 KiB * 1024 = 56320 / 512 = 110 sectores
+10 directos 1 indice indirecto simple 2 indirecto doble
+110 - 10 directos = 100
+100 - 128 = 1 indice indirecto simple
+110 + 1 indice indirecto simple = 111 sectores 
 B = 12 KiB * 1024 = 12288 / 512 = 24 sectores
-C = 1075 KiB * 1024 = 1100800 / 512 = 2150 sectores 
+24 - 10 = 14 
+14 - 128 = 114
+25 sectores = 25 * 512 = 12800 bytes ocupa total
+C = 1075 KiB * 1024 = 1100800 / 512 = 2150 sectores
+2150 - 10 = 2140 10 bloques
+2140 - 128 = 2012 1 bloque
+2012/128 = 16 bloques 
