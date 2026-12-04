@@ -232,4 +232,6 @@ C = 1075 * 1024 = 1100800 / 2048 537,5 ~ 538
 16/ 512 = 0,03 sectores ~  1 indice indirecto doble 
 541 clusters
 b-iv) 
-A= 28,5 clusters pero ees 29, 0,5 desperdicio 512/0,5 = 
+A= 29 x 2 = 56kiB - 55 KiB = 1 KiB
+B = 6 x 2 = 12 Kib - 12 KiB = 0 
+c = 541 x 2 = 1082KiB - 1075 KiB = 7 KiB
