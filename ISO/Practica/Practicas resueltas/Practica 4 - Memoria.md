@@ -241,7 +241,7 @@ B = 6 x 2 = 12 Kib - 12 KiB = 0
 c = 541 x 2 = 1082KiB - 1075 KiB = 7 KiB
 ## 27 
 7200 RPM = 60000 ms / 7200 = 8,3 1 vuelta, media = 4,16
-146 MiB seg = 149504 KiB en 1000 ms 
-ArchivoA: de (55 KiB x 149504 )/ 1000 = 8222 ms + 10,5 + 4,16
-ArchivoB: de (12 KiB x 149504 )/ 1000 = 1794 ms
-ArchivoC: de (1075 KiB x 149504 )/ 1000 = 160716ms
+146 MiB seg = 153.092.096 Bytes en 1000 ms 
+(512 Bytes x 1000) / 153.092.096 = 0,003 ms x sector
+A = (0,003 + 4,16 + 10,5) x 111 = 1627,63 ms 
+B = (0,003 + 4,16 + 10,5) x 20
