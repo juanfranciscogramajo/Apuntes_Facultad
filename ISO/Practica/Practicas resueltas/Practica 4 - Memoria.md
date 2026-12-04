@@ -220,13 +220,16 @@ b-ii)
 10 + 512 + 2(512^2) = 524810
 524810 * 512 = 268.702.720 bytes 
 b-iii)
-A = 55KiB * 1024 = 56320 bytes, 56320/ 2048 = 27,5 ~ 28 
+A = 55KiB * 1024 = 56320 bytes, 56320/ 2048 = 27,5 ~ 28
 28 - 10 = 18 
-18 - 128 = 1 indice indirecto simple 
-28 + 1 = 29 sectores
+18 - 512 = 1 indice indirecto simple 
+28 + 1 = 29 clusters
 B = 12 KiB * 1024 = 12888 bytes, 12888 / 2048 = 6 
-6 - 10 =  -4 ocupa 6 
+6 - 10 =  -4 ocupa 6 clusters
 C = 1075 * 1024 = 1100800 / 2048 537,5 ~ 538
 538 - 10 = 528 
-528 - 128 = 
-
+528 - 512 = 16 1 indice indirecto simple
+16/ 512 = 0,03 sectores ~  1 indice indirecto doble 
+541 clusters
+b-iv) 
+A= 28,5 clusters pero ees 29, 0,5 desperdicio 512/0,5 = 
