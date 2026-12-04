@@ -202,16 +202,16 @@ A = 55 KiB * 1024 = 56320 / 512 = 110 sectores
 10 directos 1 indice indirecto simple 2 indirecto doble
 110 - 10 directos = 100
 100 - 128 = 1 indice indirecto simple
-110 + 1 indice indirecto simple = 111 sectores 
+110 + 1 indice indirecto simple = <font color="#7030a0">111 sectores </font>
 B = 12 KiB * 1024 = 12288 / 512 = 24 sectores
 24 - 10 = 14 
 14 - 128 = 114
-25 sectores = 25 * 512 = 12800 bytes ocupa total
+<font color="#7030a0">25 sectores </font>= 25 * 512 = 12800 bytes ocupa total
 C = 1075 KiB * 1024 = 1100800 / 512 = 2150 sectores
 2150 - 10 = 2140 10 bloques
 2140 - 128 = 2012 1 indice indirecto simple
 2012/128 = 16 indices indirectos doble + 1 simple
-2150 sectores + 18 sectores = 2168 sectores x 512 = 1.110.016 bytes
+2150 sectores + 18 sectores = <font color="#7030a0">2168</font> <font color="#7030a0">sectores</font> x 512 = 1.110.016 bytes
 a-iv) 
 A = 111 x 0,5 = 55,5 KiB - 55 KiB = 0,5 KiB desperdicio
 B = 25 x 0,5 = 12,5 - 12 = 0,5 KiB
@@ -244,4 +244,5 @@ c = 541 x 2 = 1082KiB - 1075 KiB = 7 KiB
 146 MiB seg = 153.092.096 Bytes en 1000 ms 
 (512 Bytes x 1000) / 153.092.096 = 0,003 ms x sector
 A = (0,003 + 4,16 + 10,5) x 111 = 1627,63 ms 
-B = (0,003 + 4,16 + 10,5) x 20
+B = (0,003 + 4,16 + 10,5) x 25 = 366,5 ms
+C = (0,003 + 4,16 + 10,5) x 2168 = 31789,38 ms 
