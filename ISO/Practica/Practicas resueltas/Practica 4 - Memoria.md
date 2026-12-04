@@ -212,6 +212,10 @@ C = 1075 KiB * 1024 = 1100800 / 512 = 2150 sectores
 2140 - 128 = 2012 1 indice indirecto simple
 2012/128 = 16 indices indirectos doble + 1 simple
 2150 sectores + 18 sectores = 2168 sectores x 512 = 1.110.016 bytes
+a-iv) 
+A = 111 x 0,5 = 55,5 KiB - 55 KiB = 0,5 KiB desperdicio
+B = 25 x 0,5 = 12,5 - 12 = 0,5 KiB
+C = 2168 x 0,5 = 1084 - 1075 = 9 KiB 
 b-i) 
 2 x 1024 = 2048 bytes
 32 / 8 = 4 bytes
