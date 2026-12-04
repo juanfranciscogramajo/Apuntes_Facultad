@@ -209,5 +209,6 @@ B = 12 KiB * 1024 = 12288 / 512 = 24 sectores
 25 sectores = 25 * 512 = 12800 bytes ocupa total
 C = 1075 KiB * 1024 = 1100800 / 512 = 2150 sectores
 2150 - 10 = 2140 10 bloques
-2140 - 128 = 2012 1 bloque
-2012/128 = 16 bloques 
+2140 - 128 = 2012 1 indice indirecto simple
+2012/128 = 16 indices indirectos doble + 1 simple
+2150 sectores + 18 sectores
