@@ -259,4 +259,5 @@ a)
 nro bloque = ((8-1)/8)+2 = 2
 nro bloque = ((9-1)/8)+2 = 3
 ## 29
-a) 
+a) el kernel encuentra el bloque 45, esta BUSY, el P1 se bloquea hasta que se libere el buffer, cuando se livera despierta n procesos en espera y repite busqueda, No E/S
+b)El kernel lo busca no lo encuenta en la free list, selecciona el primer bloque libre el 9, esta en DW, lo pasa a W y lo mismo con el 152, pasa al 102 y lo toma para P1, saca el header 102 
