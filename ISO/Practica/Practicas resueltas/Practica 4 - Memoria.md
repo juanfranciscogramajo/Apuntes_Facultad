@@ -252,3 +252,9 @@ Clusters:
 A = (0,013377568 + 4,16 + 10,5) x 111 = 1628,744
 B = (0,013377568 + 4,16 + 10,5) x 25 = 366,834
 C = (0,013377568 + 4,16 + 10,5) x 2168 = 31811,88257
+## 28
+nro bloque = ((nro de inodo -1)/nro. de inodos por bloque) + bloque de comienzo de la lista de inodos. 
+Desplazamiento del inodo en el bloque = ((nro de inodo - 1) módulo (número de inodos por bloque)) * medida de inodo del disco.
+a) 
+nro bloque = ((8-1)/8)+2 = 2
+nro bloque = ((9-1)/8)+2 = 3
