@@ -239,3 +239,6 @@ b-iv)
 A= 29 x 2 = 56kiB - 55 KiB = 1 KiB
 B = 6 x 2 = 12 Kib - 12 KiB = 0 
 c = 541 x 2 = 1082KiB - 1075 KiB = 7 KiB
+## 27 
+7200 RPM = 60000 ms / 7200 = 8,3 1 vuelta, media = 4,16
+146 MiB seg = 149504 KiB seg 
