@@ -261,4 +261,5 @@ nro bloque = ((9-1)/8)+2 = 3
 ## 29
 a) el kernel encuentra el bloque 45, esta BUSY, el P1 se bloquea hasta que se libere el buffer, cuando se livera despierta n procesos en espera y repite busqueda, No E/S
 b)El kernel lo busca no lo encuenta en la free list, selecciona el primer bloque libre el 9, esta en DW, lo pasa a W y lo mismo con el 152, pasa al 102 y lo toma para P1, saca el header 102, pone el 113 en la hash queue 3. Cuando terminan W 9 y 152 vuelven al comienzo freelist
-C) El proceso lo busca en la queue 32, no lo encuentra ni en la freelist. Selecciona el primer freelist, toma el 9 y intercambia el header por 102 y reacomoda punteros haciendo que 113 quede en queue 3
+C) El proceso lo busca en la queue 2,  lo encuentra en la freelist. lo marca como busy y se lo da a P1. Se reacomoda la Freelist
+D) el Kernel busca y encuentra en queue 4, esta marcado como DW Lo marca como busy y reacomoda la freeList
