@@ -258,3 +258,5 @@ Desplazamiento del inodo en el bloque = ((nro de inodo - 1) módulo (número de 
 a) 
 nro bloque = ((8-1)/8)+2 = 2
 nro bloque = ((9-1)/8)+2 = 3
+## 29
+a) 
