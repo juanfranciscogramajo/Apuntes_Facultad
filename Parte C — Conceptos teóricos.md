@@ -3,48 +3,48 @@
 ## Parcial Primera Fecha 06/12/2025
 
 1. En paginación por demanda, el Kernel es responsable de setear el valor del bit R en 1 cuando detecta el uso de una página.
-    
-2. En la técnica de Frecuencia de Fallo de Páginas, es condición suficiente que todos los procesos tengan una tasa de fallos superior a la cota superior definida para indicar que el sistema se encuentra en Hiperpaginación (Thrashing).
-    
+    F
+2. En la técnica de Frecuencia de Fallo de Páginas, es condición suficiente que todos los procesos tengan una tasa de fallos superior a la cota superior definida para indicar que el sistema se encuentra en Hiperpaginación (Thrashing). 
+    V
 3. La ventaja en la memoria virtual que es implementada con paginación por demanda es que las páginas de un proceso pueden estar tanto en RAM (memoria principal) o en el área de swap para que el proceso pueda acceder a su contenido.
-    
+    F
 4. En el modelo del working set visto, la selección de una ventana Δ pequeña causará que (seleccione una opción):
     
 
-- no se llegue a contener la localidad.
+- no se llegue a contener la localidad.X
     
 - se mantengan páginas que no forman parte de la localidad.
     
 
-6. La asignación de espacio indexada en un filesystem podrá causar fragmentación externa si se utilizan clusters de gran tamaño.
+6. La asignación de espacio indexada en un filesystem podrá causar fragmentación externa si se utilizan clusters de gran tamaño. F
     
 7. En la técnica de buffer caché de System V, un header permanecerá ligado a una única hash durante toda su vida.
-    
+    F
 8. En el diseño de la Entrada/Salida, el servicio de “Buffering” es brindado por el driver (controlador) de cada dispositivo.
-    
+    F
 9. Un FileSystem es un componente de software que implementa archivos teniendo en cuenta las diferencias entre cada medio de almacenamiento donde el FileSystem podrá usarse.
-    
+    V
 10. La técnica de reemplazo de páginas global resulta beneficiosa sobre la local, dado que permite aislar la tasa de fallo de páginas de cada proceso.
-    
+    F
 11. Según la implementación de File System de System V, ejecutar el comando “mv archi.doc nue.doc” causará que el i-nodo del directorio donde se encuentra el archivo archi.doc sufra cambios en algunos de sus atributos.
-    
+    V
 
 ## Parcial Segunda Fecha 20/12/2025
 
 1. En el diseño de la Entrada/Salida, la gestión de errores al utilizar los dispositivos es implementada por el subsistema de E/S del Kernel. V o F
-    
+    V
 2. Un File System es un componente de software que implementa archivos de forma independiente al medio de almacenamiento donde el mismo será utilizado. V o F
-    
+    F
 3. Teniendo en cuenta los estados del bit R y M (R, M), ¿cuál sería la página óptima para elegir como víctima? (Seleccione una opción)  
-    [ ] (1,0) [ ] (0,0) [ ] (1,1) [ ] (0,1)
+    [ ] (1,0) [X ] (0,0) [ ] (1,1) [ ] (0,1)
     
-4. Seleccione una opción. En paginación por demanda, el [ ] Hardware [ ] Kernel es responsable de setear el valor del bit M en 1 cuando detecta la escritura en una dirección de la página.
+4. Seleccione una opción. En paginación por demanda, el [ X] Hardware [ ] Kernel es responsable de setear el valor del bit M en 1 cuando detecta la escritura en una dirección de la página.
     
 5. En la técnica de Frecuencia de Fallo de Páginas (PFF), cuando un proceso supera el umbral superior definido, indica (seleccione):  
-    [ ] Que hay Hiperpaginación [ ] Que al proceso le sobran marcos [ ] Que el proceso requiere más marcos
+    [ X] Que hay Hiperpaginación [ ] Que al proceso le sobran marcos [ ] Que el proceso requiere más marcos
     
 6. En la técnica de paginación por demanda, cuando un proceso requiere utilizar una página que se encuentra en el área de SWAP, solicita al Kernel que cargue la misma en un marco mediante el llamado a una SysCall. V o F
-    
+    V
 7. En el modelo del working set visto, la selección de una ventana Δ pequeña causará que (seleccione una opción):  
     [ ] no se llegue a contener la localidad [ ] se mantengan páginas que no forman parte de la localidad
     
