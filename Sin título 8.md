@@ -1,14 +1,7 @@
-
-## 7. Salón de videojuegos / Arcades | Gestión y uso de tarjetas magnéticas
-
-Ingeniería de software I 2025 — Parcial Tercera Fecha 28/11/25  
-Se solicita realizar el subsistema para un salón con juegos de video. Los clientes acceden a los juegos mediante una tarjeta magnética que adquieren en las cajas del salón. Cuando un cliente requiere una tarjeta nueva (adquirir tarjeta), el empleado pasa dicha tarjeta por un lector para verificar que no esté defectuosa (verificar tarjeta) y, si la verificación es correcta, carga en la tarjeta el nombre, apellido y DNI del cliente, junto con el monto inicial que éste decide pagar utilizando tarjeta de crédito.
-Una vez adquirida, la tarjeta puede ser recargada (recargar tarjeta) todas las veces que el cliente lo necesite, ya sea en las cajas del salón (a través de un empleado) o en los puestos de auto-recarga disponibles. En ambos casos, el proceso de recarga es el mismo: se pasa la tarjeta por el lector y el sistema verifica que no esté defectuosa. Luego se ingresa el monto a cargar y el sistema solicita el número de la tarjeta de crédito y su código de seguridad. A continuación, el sistema se conecta con un servidor externo de pagos para realizar el cobro. Si la tarjeta de crédito posee saldo suficiente, la recarga se realiza exitosamente y se actualiza el saldo disponible; en caso contrario, se informa un error de carga y no se realiza ninguna actualización. Si la verificación de la tarjeta magnética falla, se debe informar dicha situación.
-En los puestos de auto-recarga, además, el cliente puede consultar el saldo de su tarjeta. Para esto, debe pasarla por el lector y el sistema mostrará el saldo actual junto con un resumen de las últimas partidas jugadas.
-Para jugar en una máquina, el cliente pasa la tarjeta por el lector del juego. El sistema verifica que la tarjeta no esté defectuosa y, si lo está, informa la situación. Si es válida, la máquina identifica al cliente, descuenta el costo de la partida y actualiza el saldo de la tarjeta. También contabiliza la partida para las estadísticas del salón. Si el cliente ya jugó 10 partidas en el mismo día, la siguiente partida será gratuita. En caso de que la tarjeta no cuente con saldo suficiente, no se permitirá iniciar el juego y se mostrará un mensaje indicándolo.
-Cuando una tarjeta está defectuosa o es extraviada, el cliente puede dirigirse a las cajas, donde un empleado puede reemplazarla por una nueva sin costo alguno. Para esto, se debe pasar primero la nueva tarjeta por el lector para verificar que esté en buen estado. (verificar tarjeta) Luego, el sistema solicita el DNI del cliente para recuperar los datos personales y el saldo de la tarjeta original, transfiriéndolos a la tarjeta nueva. La tarjeta original debe ser dada de baja.
-Con motivo de determinar qué juegos están perdiendo popularidad, semanalmente, se genera un reporte de los juegos ordenado ascendentemente por la cantidad de partidas jugadas.
-Nota: Tenga en cuenta que solo se aceptan pagos con tarjeta de crédito para la carga de saldo y que cada vez que la tarjeta se pasa por un lector debe verificarse su estado. Si la verificación falla, debe informarse la situación.
-Consigna requerida:
-1- Realizar el diagrama completo, se debe incluir algún extend y/o uses.
-2- Realizar los escenarios asociados al cliente y extensiones o usos en caso de que corresponda.
+Socio           = (nroSocio, DNI, nombre, apellido, telefono, direccion)
+Editorial       = (codEditorial, nombre, pais)
+Libro           = (isbn, titulo, codEditorial(FK), anio, stockA)
+Autor           = (codAutor, nombre, apellido, nacionalidad)
+LibroAutor      = (isbn(FK), codAutor(FK))
+Prestamo        = (nroPrestamo, nroSocio(FK), fecha)
+DetallePrestamo = (nroPrestamo(FK), isbn(FK), dias)
