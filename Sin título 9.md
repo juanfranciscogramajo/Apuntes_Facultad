@@ -2,16 +2,23 @@
 #! /bin/bash
 cant=0
 log="/var/log/archivo-encontrado-$1.log"
+cant=0
 while [ ! termine ] do 
 	if [ $# -ne 1 ]; then
 		echo "Uso: $0 parametro"
-		
+		exit 2
 	else
 	for home in $(cut -d: -f6 /etc/passwd); do
 		if [ -d "$home"] || [ ! -z "$home" ]; then
-			ruta=$(find "$home" $1 -type f)
-			
-				echo echo "" 
+			for r in $(find "$home" $1 -type f -name "$1" 2>/dev/null); do
+				echo "$r" >> "$log"
+				cant=(())
+				if [ $cant -ge 10 ]; then
+					exit 0
+				fi
+		fi
+	done
+	sleep 3600 
 done
 
 ```
