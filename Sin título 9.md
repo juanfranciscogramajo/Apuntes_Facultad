@@ -1,13 +1,17 @@
 ```
 #! /bin/bash
-termine=true
+cant=0
+log="/var/log/archivo-encontrado-$1.log"
 while [ ! termine ] do 
 	if [ $# -ne 1 ]; then
 		echo "Uso: $0 parametro"
-	fi
-	for us in $(cut -d: -f6 /etc/passwd); do
-		if [ -d "$us"] || [ ! -z "$us" ]; then
-			if (find "$us" $1 -type f)
+		
+	else
+	for home in $(cut -d: -f6 /etc/passwd); do
+		if [ -d "$home"] || [ ! -z "$home" ]; then
+			ruta=$(find "$home" $1 -type f)
+			
+				echo echo "" 
 done
 
 ```
