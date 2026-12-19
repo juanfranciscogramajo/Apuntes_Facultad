@@ -32,6 +32,33 @@ if [ -f /usr/lib/functions.sh ]; then
 fi
 source /usr/lib/functions/sh
 init(){
-
+	arreglo=()
+	return 0
 }
+add_number(){
+	if [ $# -ne 1 ]; then
+		echo "Uso: $0 numero"
+	fi
+	if [ ! is_number "$1" ]; then
+		return 1
+	fi
+	arreglp+="$1"
+	return 0
+}
+all_numbers(){
+	if [ "$#{arreglo[@]}" -lt 1 ];then
+		echo "El arreglo esta vacio"
+		return 1
+	echo "${arreglo[@]}"
+	return 0
+}
+sum(){
+	cant=0
+	for a in "${arreglo[@]}"
+		cant=((cant + a))
+	echo "La suma total es: $cant"
+	return 0
+}
+
+
 ```
